@@ -36,4 +36,4 @@
     max_clusterSize : 20000
     noise_point_cloud_range : 0.1
     enable_id: false
-    positioning_detection_mode : 'fast_point' # point_cloud, depth_image, fast_point
+    positioning_detection_mode : 'point_cloud_fast' # point_cloud, depth_image, point_cloud_fast, depth_image_fast
